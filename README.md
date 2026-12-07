@@ -4,7 +4,9 @@
 [![Last commit](https://img.shields.io/github/last-commit/god4claw/how-proxy-detection-works?style=flat-square)](https://github.com/god4claw/how-proxy-detection-works/commits/main)
 [![Sections](https://img.shields.io/badge/разделов-17-informational?style=flat-square)](docs/README.md)
 
-**Разбор сетевых и браузерных признаков, по которым риск-движки отличают прокси от живого пользователя.** С реальными скриншотами BrowserLeaks, двумя стендами (эталонным и провальным) и честными границами применимости.
+**Разбор сетевых и браузерных признаков, по которым риск-движки отличают прокси от живого пользователя.** С реальными скриншотами BrowserLeaks, двумя стендами (эталонным и провальным) и честными границами применимости. Слой отпечатка браузера разобран отдельно — в [«Как антифрод детектит отпечаток браузера»](https://github.com/god4claw/how-fingerprint-detection-works).
+
+
 
 Сначала — что делать и как выбрать exit. Потом — почему это работает: TTL, p0f/JA4T, MSS, RTT, TLS/HTTP2, QUIC, WebRTC, Client Hints, IPv6. В конце — где антифрод ошибается, чего не хватает в этой картине и почему «чистый IP» ничего не гарантирует.
 
