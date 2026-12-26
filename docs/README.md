@@ -49,6 +49,7 @@
 - **[Эксперименты](../experiments/README.md)** — воспроизводимые измерения: зазор ACK→ClientHello на прямом пути, CONNECT и SOCKS5, захват SYN через локальный TUN-прокси.
 - **[Скриншоты](../screenshots/README.md)** — как сняты, что замазано, чем отличаются стенды.
 - **[Лицензия](../LICENSE)** — CC BY 4.0.
+- **Соседние разборы** — [как антифрод детектит отпечаток браузера](https://github.com/god4claw/how-fingerprint-detection-works) · [как работает антидетект-браузер](https://github.com/god4claw/how-antidetect-browser-works).
 
 ---
 

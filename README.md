@@ -4,7 +4,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/god4claw/how-proxy-detection-works?style=flat-square)](https://github.com/god4claw/how-proxy-detection-works/commits/main)
 [![Sections](https://img.shields.io/badge/разделов-17-informational?style=flat-square)](docs/README.md)
 
-**Разбор сетевых и браузерных признаков, по которым риск-движки отличают прокси от живого пользователя.** С реальными скриншотами BrowserLeaks, двумя стендами (эталонным и провальным) и честными границами применимости. Слой отпечатка браузера разобран отдельно — в [«Как антифрод детектит отпечаток браузера»](https://github.com/god4claw/how-fingerprint-detection-works).
+**Разбор сетевых и браузерных признаков, по которым риск-движки отличают прокси от живого пользователя.** С реальными скриншотами BrowserLeaks, двумя стендами (эталонным и провальным) и честными границами применимости. Слой отпечатка браузера разобран отдельно — в [«Как антифрод детектит отпечаток браузера»](https://github.com/god4claw/how-fingerprint-detection-works). Как эти слои собирает браузер — в [«Как работает антидетект-браузер»](https://github.com/god4claw/how-antidetect-browser-works).
 
 
 
@@ -77,4 +77,4 @@
 
 Текст и схемы — [CC BY 4.0](LICENSE): можно использовать с указанием авторства и ссылкой на репозиторий. Скриншоты — BrowserLeaks © 2011–2026, приведены как иллюстрация к разбору; все чувствительные поля замазаны. Если вы используете фрагменты — сохраняйте подпись и ссылку на первоисточник.
 
-<sub>Репозиторий: [god4claw/how-proxy-detection-works](https://github.com/god4claw/how-proxy-detection-works) · Вопросы и правки — через issue или PR.</sub>
+<sub>Репозиторий: [god4claw/how-proxy-detection-works](https://github.com/god4claw/how-proxy-detection-works) · Рядом: [отпечаток](https://github.com/god4claw/how-fingerprint-detection-works) · [антидетект](https://github.com/god4claw/how-antidetect-browser-works) · Вопросы и правки — через issue или PR.</sub>
